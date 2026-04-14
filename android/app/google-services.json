@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "19282992553",
+    "project_id": "finease-c59f2",
+    "storage_bucket": "finease-c59f2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:19282992553:android:639a8e30b431dace54b8b8",
+        "android_client_info": {
+          "package_name": "com.example.finease"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "19282992553-7311atn96caeuc1okrdd3us4l8qqenie.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAOY8fOV5O01L80WQV6YEmVXlkzc3yYtR8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "19282992553-7311atn96caeuc1okrdd3us4l8qqenie.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
